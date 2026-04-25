@@ -1,0 +1,25 @@
+export const business = {
+  name: 'Lash Ella',
+  tagline: 'Effortless Beauty Through Lashes & Brows',
+  subTagline: 'London\'s go-to studio for custom lash extensions, Korean lash lifts & brow laminations.',
+  phone: '519-859-7170',
+  phoneLink: 'tel:+15198597170',
+  address: 'Bombshell Wellness Studio, London, ON',
+  neighborhood: 'South London',
+  instagram: 'https://www.instagram.com/lash.ella.london/',
+  heroImage: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1400&q=80',
+  services: [
+    { name: 'Classic Lash Extensions', desc: 'Natural, lightweight lashes that enhance your everyday look — perfect for low-maintenance beauty.', image: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&q=80', slug: 'classic-lashes', needsBooking: true },
+    { name: 'Volume & Mega Volume', desc: 'Dramatic, full lash sets built for maximum impact. Custom-mapped to your eye shape.', image: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80', slug: 'volume-lashes', needsBooking: true },
+    { name: 'Korean Lash Lift', desc: 'No extensions needed — just beautifully lifted, curled natural lashes that last 6–8 weeks.', image: 'https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=800&q=80', slug: 'lash-lift', needsBooking: true },
+    { name: 'Brow Lamination', desc: 'Fluffy, full, sculpted brows with a semi-permanent treatment that keeps them perfect for weeks.', image: 'https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=800&q=80', slug: 'brow-lamination', needsBooking: true },
+    { name: 'Lash & Brow Combo', desc: 'The full package — lash extensions or lift plus brow lamination in one appointment.', image: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=800&q=80', slug: 'combo', needsBooking: true },
+    { name: 'Lash Fills', desc: 'Keep your set looking fresh. Regular fills every 2–3 weeks to maintain volume and retention.', image: 'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80', slug: 'lash-fills', needsBooking: true },
+  ],
+  reviews: [
+    { name: 'Melissa R.', text: 'Danielle is incredible — my lashes have never looked this natural and full. 6-week retention and I\'m obsessed.', stars: 5 },
+    { name: 'Ashley T.', text: 'Best lash artist in London. She takes her time, listens to what you want and delivers every single time.', stars: 5 },
+    { name: 'Jordan K.', text: 'I was nervous about extensions but Danielle made me feel so comfortable. Absolutely beautiful result!', stars: 5 },
+  ],
+  stats: [{ label: 'Certified Lash Artist', value: '4x' }, { label: 'Client Retention', value: '6 Wks' }, { label: 'London, ON', value: '📞' }],
+}
